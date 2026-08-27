@@ -1,0 +1,8 @@
+{
+  "name": "TailorOS Bespoke Atelier Operating System",
+  "description": "TailorOS mobile-first bespoke tailoring app with welcome onboarding, phone auth with OTP, store setup, multi-tenant role isolation, 4-tab bottom navigation (Orders, Tasks, Work Calendar with heatmap, Metrics & P&L), slide-out drawer menu, 7-stage drag-and-drop production board, hands-free Gemini Voice-to-Measurement dictation, dynamic garment templates, and PostgreSQL migration studio.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
